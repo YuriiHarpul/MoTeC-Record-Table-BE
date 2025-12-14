@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Gran Turismo",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=Gran+Turismo"
+    },
+    {
+        "name": "Forza Motorsport",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=Forza+Motorsport"
+    },
+    {
+        "name": "Assetto Corsa",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=Assetto+Corsa"
+    },
+    {
+        "name": "Assetto Corsa Competizione",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=AC+Competizione"
+    },
+    {
+        "name": "iRacing",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=iRacing"
+    },
+    {
+        "name": "rFactor 2",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=rFactor+2"
+    },
+    {
+        "name": "Automobilista 2",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=Automobilista+2"
+    },
+    {
+        "name": "Project CARS 2",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=Project+CARS+2"
+    },
+    {
+        "name": "F1 (серія від Codemasters)",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=F1+Series"
+    },
+    {
+        "name": "RaceRoom Racing Experience",
+        "image_url": "https://placehold.co/600x800/151515/ffffff?text=RaceRoom"
+    }
+]

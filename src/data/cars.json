@@ -1,0 +1,218 @@
+{
+    "GT3": [
+        {
+            "name": "Aston Martin V12 Vantage GT3 2013",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Aston+Martin+V12+Vantage+GT3+2013"
+        },
+        {
+            "name": "Aston Martin V8 Vantage GT3 2019",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Aston+Martin+V8+Vantage+GT3+2019"
+        },
+        {
+            "name": "Audi R8 LMS GT3 2015",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Audi+R8+LMS+GT3+2015"
+        },
+        {
+            "name": "Audi R8 LMS Evo GT3 2019",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Audi+R8+LMS+Evo+GT3+2019"
+        },
+        {
+            "name": "Audi R8 LMS Evo II GT3 2022",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Audi+R8+LMS+Evo+II+GT3+2022"
+        },
+        {
+            "name": "Bentley Continental GT3 2015",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Bentley+Continental+GT3+2015"
+        },
+        {
+            "name": "Bentley Continental GT3 2018",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Bentley+Continental+GT3+2018"
+        },
+        {
+            "name": "BMW M6 GT3 2017",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=BMW+M6+GT3+2017"
+        },
+        {
+            "name": "BMW M4 GT3 2021",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=BMW+M4+GT3+2021"
+        },
+        {
+            "name": "Emil Frey Jaguar GT3 2012",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Emil+Frey+Jaguar+GT3+2012"
+        },
+        {
+            "name": "Ferrari 488 GT3 2018",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Ferrari+488+GT3+2018"
+        },
+        {
+            "name": "Ferrari 488 EVO GT3 2020",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Ferrari+488+EVO+GT3+2020"
+        },
+        {
+            "name": "Ferrari 296 GT3 2023",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Ferrari+296+GT3+2023"
+        },
+        {
+            "name": "Honda NSX GT3 2017",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Honda+NSX+GT3+2017"
+        },
+        {
+            "name": "Honda NSX Evo GT3 2019",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Honda+NSX+Evo+GT3+2019"
+        },
+        {
+            "name": "Lamborghini Huracan GT3 2015",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Lamborghini+Huracan+GT3+2015"
+        },
+        {
+            "name": "Lamborghini Huracan Evo GT3 2019",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Lamborghini+Huracan+Evo+GT3+2019"
+        },
+        {
+            "name": "Lamborghini Huracan EVO2 GT3 2023",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Lamborghini+Huracan+EVO2+GT3+2023"
+        },
+        {
+            "name": "Lexus RC F GT3 2016",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Lexus+RC+F+GT3+2016"
+        },
+        {
+            "name": "McLaren 650S GT3 2015",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=McLaren+650S+GT3+2015"
+        },
+        {
+            "name": "McLaren 720S GT3 2019",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=McLaren+720S+GT3+2019"
+        },
+        {
+            "name": "McLaren 720s Evo GT3 2023",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=McLaren+720s+Evo+GT3+2023"
+        },
+        {
+            "name": "Mercedes AMG GT3 2015",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Mercedes+AMG+GT3+2015"
+        },
+        {
+            "name": "Mercedes AMG Evo GT3 2020",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Mercedes+AMG+Evo+GT3+2020"
+        },
+        {
+            "name": "Nissan GTR Nismo GT3 2015",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Nissan+GTR+Nismo+GT3+2015"
+        },
+        {
+            "name": "Nissan GTR Nismo GT3 2018",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Nissan+GTR+Nismo+GT3+2018"
+        },
+        {
+            "name": "Porsche 911 GT3 R 2018",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Porsche+911+GT3+R+2018"
+        },
+        {
+            "name": "Porsche 911 II GT3R 2019",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Porsche+911+II+GT3R+2019"
+        },
+        {
+            "name": "Porsche 992 GT3R 2023",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Porsche+992+GT3R+2023"
+        },
+        {
+            "name": "Reiter Engineering R-EX GT3 2017",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Reiter+Engineering+R-EX+GT3+2017"
+        }
+    ],
+    "GT4": [
+        {
+            "name": "Alpine A110 2018",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Alpine+A110+2018"
+        },
+        {
+            "name": "AMR V8 Vantage 2018",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=AMR+V8+Vantage+2018"
+        },
+        {
+            "name": "Audi R8 LMS 2018",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Audi+R8+LMS+2018"
+        },
+        {
+            "name": "BMW M4 2018",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=BMW+M4+2018"
+        },
+        {
+            "name": "Chevrolet Camaro R 2017",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Chevrolet+Camaro+R+2017"
+        },
+        {
+            "name": "Ginetta G55 2012",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Ginetta+G55+2012"
+        },
+        {
+            "name": "KTM X-Bow 2016",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=KTM+X-Bow+2016"
+        },
+        {
+            "name": "Maserati Granturismo MC 2016",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Maserati+Granturismo+MC+2016"
+        },
+        {
+            "name": "McLaren 570S 2016",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=McLaren+570S+2016"
+        },
+        {
+            "name": "Mercedes AMG 2016",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Mercedes+AMG+2016"
+        },
+        {
+            "name": "Porsche 718 Cayman GT4 Clubsport 2019",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Porsche+718+Cayman+GT4+Clubsport+2019"
+        }
+    ],
+    "GT2": [
+        {
+            "name": "Audi R8 LMS GT2",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Audi+R8+LMS+GT2"
+        },
+        {
+            "name": "KTM X-Bow GT2",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=KTM+X-Bow+GT2"
+        },
+        {
+            "name": "Maserati MC20 GT2",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Maserati+MC20+GT2"
+        },
+        {
+            "name": "Mercedes-AMG GT2",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Mercedes-AMG+GT2"
+        },
+        {
+            "name": "Porsche 991 II GT2 RS CS Evo",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Porsche+991+II+GT2+RS+CS+Evo"
+        },
+        {
+            "name": "Porsche 935 GT2",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Porsche+935+GT2"
+        }
+    ],
+    "GTC": [
+        {
+            "name": "Ferrari 488 Challenge Evo 2020",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Ferrari+488+Challenge+Evo+2020"
+        },
+        {
+            "name": "Lamborghini Huracan Super Trofeo 2015",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Lamborghini+Huracan+Super+Trofeo+2015"
+        },
+        {
+            "name": "Lamborghini Huracan Super Trofeo Evo 2 2021",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Lamborghini+Huracan+Super+Trofeo+Evo+2+2021"
+        },
+        {
+            "name": "Porsche 911 II GT3 Cup 2017",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Porsche+911+II+GT3+Cup+2017"
+        },
+        {
+            "name": "Porsche 911 GT3 Cup (992) 2021",
+            "image_url": "https://placehold.co/600x400/1a1a1a/ffffff?text=Porsche+911+GT3+Cup+(992)+2021"
+        }
+    ]
+}

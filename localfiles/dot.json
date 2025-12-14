@@ -1,0 +1,328 @@
+{
+    "info": {
+        "_postman_id": "b7891234-1234-4321-8765-a1b2c3d4e5f6",
+        "name": "Nest Sim API",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Auth",
+            "item": [
+                {
+                    "name": "Register",
+                    "request": {
+                        "method": "POST",
+                        "header": [],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"email\": \"test@user.com\",\n    \"password\": \"password123\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        },
+                        "url": {
+                            "raw": "{{baseUrl}}/auth/register",
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "path": [
+                                "auth",
+                                "register"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Login",
+                    "event": [
+                        {
+                            "listen": "test",
+                            "script": {
+                                "exec": [
+                                    "var jsonData = pm.response.json();",
+                                    "pm.environment.set(\"access_token\", jsonData.access_token);",
+                                    "console.log(\"Access Token set:\", jsonData.access_token);"
+                                ],
+                                "type": "text/javascript"
+                            }
+                        }
+                    ],
+                    "request": {
+                        "method": "POST",
+                        "header": [],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"email\": \"test@user.com\",\n    \"password\": \"password123\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        },
+                        "url": {
+                            "raw": "{{baseUrl}}/auth/login",
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "path": [
+                                "auth",
+                                "login"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Get Profile",
+                    "request": {
+                        "auth": {
+                            "type": "bearer",
+                            "bearer": [
+                                {
+                                    "key": "token",
+                                    "value": "{{access_token}}",
+                                    "type": "string"
+                                }
+                            ]
+                        },
+                        "method": "GET",
+                        "url": {
+                            "raw": "{{baseUrl}}/users/profile",
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "path": [
+                                "users",
+                                "profile"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Sessions",
+            "item": [
+                {
+                    "name": "Upload Session (Auth)",
+                    "request": {
+                        "auth": {
+                            "type": "bearer",
+                            "bearer": [
+                                {
+                                    "key": "token",
+                                    "value": "{{access_token}}",
+                                    "type": "string"
+                                }
+                            ]
+                        },
+                        "method": "POST",
+                        "body": {
+                            "mode": "formdata",
+                            "formdata": [
+                                {
+                                    "key": "file",
+                                    "type": "file",
+                                    "src": []
+                                },
+                                {
+                                    "key": "ldx",
+                                    "type": "file",
+                                    "src": []
+                                },
+                                {
+                                    "key": "track",
+                                    "value": "Spa Francorchamps",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "vehicle",
+                                    "value": "Porsche 911 GT3 R",
+                                    "type": "text"
+                                },
+                                {
+                                    "key": "simulator",
+                                    "value": "Assetto Corsa Competizione",
+                                    "type": "text"
+                                }
+                            ]
+                        },
+                        "url": {
+                            "raw": "{{baseUrl}}/sessions/upload",
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "path": [
+                                "sessions",
+                                "upload"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Get Best Sessions",
+                    "request": {
+                        "auth": {
+                            "type": "bearer",
+                            "bearer": [
+                                {
+                                    "key": "token",
+                                    "value": "{{access_token}}",
+                                    "type": "string"
+                                }
+                            ]
+                        },
+                        "method": "GET",
+                        "url": {
+                            "raw": "{{baseUrl}}/sessions/best?track=Spa Francorchamps&vehicle=Porsche 911 GT3 R&simulator=Assetto Corsa Competizione",
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "path": [
+                                "sessions",
+                                "best"
+                            ],
+                            "query": [
+                                {
+                                    "key": "track",
+                                    "value": "Spa Francorchamps"
+                                },
+                                {
+                                    "key": "vehicle",
+                                    "value": "Porsche 911 GT3 R"
+                                },
+                                {
+                                    "key": "simulator",
+                                    "value": "Assetto Corsa Competizione"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Get Recent Sessions",
+                    "request": {
+                        "auth": {
+                            "type": "bearer",
+                            "bearer": [
+                                {
+                                    "key": "token",
+                                    "value": "{{access_token}}",
+                                    "type": "string"
+                                }
+                            ]
+                        },
+                        "method": "GET",
+                        "url": {
+                            "raw": "{{baseUrl}}/sessions/recent?limit=10&simulator=Assetto Corsa Competizione",
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "path": [
+                                "sessions",
+                                "recent"
+                            ],
+                            "query": [
+                                {
+                                    "key": "limit",
+                                    "value": "10"
+                                },
+                                {
+                                    "key": "simulator",
+                                    "value": "Assetto Corsa Competizione"
+                                },
+                                {
+                                    "key": "track",
+                                    "value": "",
+                                    "disabled": true
+                                },
+                                {
+                                    "key": "vehicle",
+                                    "value": "",
+                                    "disabled": true
+                                }
+                            ]
+                        }
+                    }
+                },
+                [
+                    {
+                        "name": "Get Cars List",
+                        "request": {
+                            "method": "GET",
+                            "url": {
+                                "raw": "{{baseUrl}}/sessions/cars",
+                                "host": [
+                                    "{{baseUrl}}"
+                                ],
+                                "path": [
+                                    "sessions",
+                                    "cars"
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "name": "Get Tracks List",
+                        "request": {
+                            "method": "GET",
+                            "url": {
+                                "raw": "{{baseUrl}}/sessions/tracks",
+                                "host": [
+                                    "{{baseUrl}}"
+                                ],
+                                "path": [
+                                    "sessions",
+                                    "tracks"
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "name": "Download Motec File",
+                        "request": {
+                            "auth": {
+                                "type": "bearer",
+                                "bearer": [
+                                    {
+                                        "key": "token",
+                                        "value": "{{access_token}}",
+                                        "type": "string"
+                                    }
+                                ]
+                            },
+                            "method": "GET",
+                            "url": {
+                                "raw": "{{baseUrl}}/sessions/download/:sessionId/ld",
+                                "host": [
+                                    "{{baseUrl}}"
+                                ],
+                                "path": [
+                                    "sessions",
+                                    "download",
+                                    ":sessionId",
+                                    "ld"
+                                ],
+                                "variable": [
+                                    {
+                                        "key": "sessionId",
+                                        "value": "64d3b...",
+                                        "description": "ID of the session to download"
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                ]
+            ]
+        }
+    ],
+    "variable": [
+        {
+            "key": "baseUrl",
+            "value": "http://localhost:3000",
+            "type": "string"
+        }
+    ]
+}

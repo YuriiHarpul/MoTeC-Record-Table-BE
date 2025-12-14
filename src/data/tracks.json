@@ -1,0 +1,102 @@
+[
+    {
+        "name": "Barcelona",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Barcelona"
+    },
+    {
+        "name": "Brands Hatch",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Brands+Hatch"
+    },
+    {
+        "name": "Hungaroring",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Hungaroring"
+    },
+    {
+        "name": "Misano",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Misano"
+    },
+    {
+        "name": "Monza",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Monza"
+    },
+    {
+        "name": "Nürburgring",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Nurburgring"
+    },
+    {
+        "name": "Paul Ricard",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Paul+Ricard"
+    },
+    {
+        "name": "Silverstone",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Silverstone"
+    },
+    {
+        "name": "Spa-Francochamps",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Spa-Francochamps"
+    },
+    {
+        "name": "Zandvoort",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Zandvoort"
+    },
+    {
+        "name": "Zolder",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Zolder"
+    },
+    {
+        "name": "Snetterton",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Snetterton"
+    },
+    {
+        "name": "Oulton Park",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Oulton+Park"
+    },
+    {
+        "name": "Donington Park",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Donington+Park"
+    },
+    {
+        "name": "Kyalami Grand Prix Circuit",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Kyalami+GP"
+    },
+    {
+        "name": "Suzuka Circuit",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Suzuka+Circuit"
+    },
+    {
+        "name": "Weathertech Raceway Laguna Seca",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Laguna+Seca"
+    },
+    {
+        "name": "Mount Panorama Circuit",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Mount+Panorama"
+    },
+    {
+        "name": "Autodromo Internazionale Enzo e Dino Ferrari – Imola",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Imola+Circuit"
+    },
+    {
+        "name": "Watkins Glen",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Watkins+Glen"
+    },
+    {
+        "name": "Circuit of the Americas (COTA)",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=COTA"
+    },
+    {
+        "name": "Indianapolis",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Indianapolis"
+    },
+    {
+        "name": "Circuit Ricardo Tormo (Valencia)",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Valencia+Circuit"
+    },
+    {
+        "name": "Red Bull Ring",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Red+Bull+Ring"
+    },
+    {
+        "name": "24H Nürburgring (Nordschleife)",
+        "image_url": "https://placehold.co/800x450/252525/ffffff?text=Nordschleife+24H"
+    }
+]
