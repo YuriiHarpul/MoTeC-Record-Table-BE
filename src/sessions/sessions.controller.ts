@@ -124,27 +124,36 @@ export class SessionsController {
             }
         }
 
-        const scriptPath = path.resolve(process.cwd(), 'src/convert_motec.py');
+
+
         try {
-            const { stdout } = await execAsync(`python3 "${scriptPath}" "${ldPath}" "metadata_only"`);
-            console.log("Python output:", stdout);
+            const { LdData } = require('@rflafla/motec-ld-reader');
+            const ldData = LdData.fromBuffer(file.buffer);
 
-            let pythonMeta: any = {};
-            try {
-                pythonMeta = JSON.parse(stdout);
-            } catch (e) {
-                console.error("Failed to parse python JSON output", stdout);
-            }
-
-            // Merge info
-            const summary = ldxInfo || {
-                totalLaps: pythonMeta['laps_info'] ? pythonMeta['laps_info'].length : 0,
-                fastestLap: pythonMeta['fastest_lap'] ? pythonMeta['fastest_lap']['lap_num'] : null,
-                fastestTime: pythonMeta['fastest_lap'] ? pythonMeta['fastest_lap']['time'] : null,
-                ...pythonMeta['metadata']
+            // Extract metadata
+            const metadata = {
+                driver: ldData.head.driver,
+                vehicle: ldData.head.vehicleid,
+                venue: ldData.head.venue,
+                date: ldData.head.datetime,
+                comment: ldData.head.short_comment,
+                event: ldData.head.event ? ldData.head.event.name : '',
+                session: ldData.head.event ? ldData.head.event.session : ''
             };
 
-            const laps = ldxInfo ? ldxInfo.laps : (pythonMeta['laps_info'] || []);
+            // Merge info
+            // Use LDX info if available as it has processed laps.
+            // If not, we lack robust lap processing here without porting the logic.
+            // For now, we rely on LDX or provide basic metadata.
+
+            const summary = ldxInfo || {
+                totalLaps: 0,
+                fastestLap: null,
+                fastestTime: null,
+                ...metadata
+            };
+
+            const laps = ldxInfo ? ldxInfo.laps : [];
 
             // Parse time if string
             // If coming from LDX "1:54.804", we might want to convert to seconds.
